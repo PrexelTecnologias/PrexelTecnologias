@@ -101,8 +101,7 @@ export const Mision = () => (
 
 export const Perfil = () => (
   <div className="panel text-center mx-auto" style={{ maxWidth: 480 }}>
-    <Imagen archivo="foto.jpg" alt="Foto de perfil" className="foto">Tu foto</Imagen>
-    <h1 className="h2">Tu nombre</h1>
+    <h1 className="h2">Jorge Vera</h1>
     <p>Fundador de Prexel Tecnologías. Desarrollo de software y soporte técnico.</p>
     <a className="btn btn-primary" href={wpp('Hola, me gustaría platicar contigo')} target="_blank" rel="noreferrer">Enviar mensaje</a>
   </div>
